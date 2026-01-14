@@ -1,0 +1,10 @@
+Car
+Pedestrian
+Traffic Light
+Sign
+Truck
+Motorcycle
+Bicycle
+Bus
+Van
+Other
